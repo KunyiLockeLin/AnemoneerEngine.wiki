@@ -1,6 +1,6 @@
-[The best reference: http://www.pbr-book.org/](http://www.pbr-book.org/)
+[The best reference http://www.pbr-book.org/](http://www.pbr-book.org/)
 
-[The basic concep: LearnOpenGL-PBR Theory: https://learnopengl.com/PBR/Theory](https://learnopengl.com/PBR/Theory)
+[The basic concept https://learnopengl.com/PBR/Theory](https://learnopengl.com/PBR/Theory)
 
 Disney used PBR in Wreck-It Ralph, 2012. And then it published a paper about it in ACM SIGGRAPH 2012. Unreal Engine 4 did a presentation on how PBR worked in real-time in ACM SIGGRAPH 2013.
                        
