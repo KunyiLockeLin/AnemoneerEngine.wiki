@@ -1,5 +1,7 @@
 [The best reference of PBR http://www.pbr-book.org/](http://www.pbr-book.org/)
+
 [The basic concept: LearnOpenGL-PBR Theory: https://learnopengl.com/PBR/Theory](https://learnopengl.com/PBR/Theory)
+
 Disney used PBR in Wreck-It Ralph, 2012. And then it published a paper about it in ACM SIGGRAPH 2012. Unreal Engine 4 did a presentation on how PBR worked in real-time in ACM SIGGRAPH 2013.
                        
 According to these two papers, PBR has to follow energy conserving. Input light energy equals output light energy. When a light hits a surface, it splits into two parts. One is a reflection— we call it specular— another is refraction on the surface which is diffused.
