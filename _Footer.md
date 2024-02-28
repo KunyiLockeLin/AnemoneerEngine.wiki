@@ -1,1 +1,1 @@
-xyz
+This's common footer.
